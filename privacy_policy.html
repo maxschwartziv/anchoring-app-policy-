@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anchoring App - Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0 auto; padding: 2rem 1.25rem 4rem; max-width: 42rem;
+         font: 16px/1.6 -apple-system, Segoe UI, Roboto, sans-serif; }
+  h1 { font-size: 1.7rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  ul { padding-left: 1.2rem; }
+  a { color: #0b6ea9; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy for Anchoring App</h1>
+<p><strong>Last updated: August 26, 2026</strong></p>
+<p>Anchoring App (&quot;the app&quot;) is developed for boaters to plan anchorages, monitor depth, and watch for anchor drag. This policy explains what data the app accesses and how it is used.</p>
+<h2>Data we collect</h2>
+<p><strong>Location data.</strong> The app uses your device&#x27;s GPS location (fine and coarse) to: - Show your position on the chart - Calculate the charted depth under your boat - Monitor anchor drag and alert you if your boat moves outside a set radius or fence (anchor watch) - Record GPS tracks that you explicitly start and can export as GPX files</p>
+<p>Location data is used <strong>only on your device</strong>. It is not transmitted to us, sold, or shared with any third party. GPS tracks and anchor-watch settings are stored locally in the app&#x27;s private storage and, if you choose to export a track, saved as a file you control.</p>
+<p><strong>Location while backgrounded.</strong> The anchor-watch feature runs as a foreground service so it can keep monitoring your position and sound an alarm if you drag anchor while the app is in the background or the screen is off. This is the sole purpose of background location access — it stops as soon as you end the watch.</p>
+<p><strong>Turning location off.</strong> Location is under your control. The GPS indicator on the chart shows whether location is on, and tapping it - or the <strong>Use GPS (location)</strong> switch in Settings - turns it off. With it off the app requests no location from the system at all: no position on the chart, no depth under the boat, no track recording, and no anchor watch. Turning it off while an anchor watch is armed clears that watch, because an alarm that cannot see your position cannot warn you.</p>
+<h2>Data we do not collect</h2>
+<p>We do not collect or have access to your name, email address, contacts, photos, or any other personal information. The app has no user accounts, no analytics SDKs, and no advertising SDKs.</p>
+<h2>Network requests</h2>
+<p>The app fetches publicly available satellite map imagery and map font resources from third-party map tile providers (ArcGIS Online and the MapLibre demo tile service) so it can render the chart background. These requests include the map area currently on screen (tile coordinates), not your precise GPS location, and are not linked to any personal identifier.</p>
+<p>Bathymetry (depth), substrate, and sonar overlay data are bundled with the app itself and served locally on your device — they are never uploaded anywhere.</p>
+<p><strong>Optional chart downloads.</strong> Surveys beyond the one bundled with the app are delivered by Google Play as on-demand asset packs, and only when you ask for a particular survey. Play handles that download; the request identifies the pack, not you or your position. Downloaded charts are stored on your device and can be removed again from <strong>Settings &gt; Downloaded charts</strong>.</p>
+<p><strong>Charts you import.</strong> If you import an <code>.mbtiles</code> chart, the app reads only the file you pick and copies it into its own private storage. It has no other access to your files and uploads nothing.</p>
+<h2>Data retention and deletion</h2>
+<p>All app data (anchor-watch settings, saved waypoints, recorded tracks, preferences) is stored locally on your device. Uninstalling the app or clearing its storage from Android Settings permanently deletes this data.</p>
+<h2>Children&#x27;s privacy</h2>
+<p>The app is not directed at children and does not knowingly collect data from children.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the &quot;Last updated&quot; date above will be revised and the new policy posted at the same URL.</p>
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to: <strong>maxschwartziv@gmail.com</strong></p>
+</body>
+</html>
